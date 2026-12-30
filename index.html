@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>موقع Netlify - تكليف الاستضافة السحابية</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background: linear-gradient(135deg, #0b1e23 0%, #0f3d44 100%);
+      color: #f0fdfa;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid #14b8a6;
+      border-radius: 16px;
+      padding: 36px 32px;
+      max-width: 560px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block;
+      background: #0d9488;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: 26px; margin-bottom: 12px; }
+    p { font-size: 15px; line-height: 1.8; color: #ccfbf1; margin-bottom: 20px; }
+    .info {
+      background: rgba(2, 6, 23, 0.65);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: right;
+      border: 1px solid #115e59;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid #134e4a;
+      font-size: 14px;
+    }
+    .row:last-child { border-bottom: none; }
+    .label { color: #99f6e4; }
+    .value { color: #5eead4; font-weight: 600; }
+    footer { margin-top: 20px; font-size: 12px; color: #5eead4; opacity: 0.7; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">الموقع الثاني • Netlify</span>
+    <h1>مرحباً بكم على منصة Netlify</h1>
+    <p>تم نشر هذا الموقع الثابت (Static Website) بنجاح عبر منصة <strong>Netlify</strong> ضمن متطلبات تكليف الاستضافة السحابية.</p>
+    <section class="info">
+      <div class="row"><span class="label">الاسم:</span><span class="value" id="student-name">يوسف محمد صعتره</span></div>
+      <div class="row"><span class="label">الكود المميز:</span><span class="value" id="student-code">202410100763</span></div>
+      <div class="row"><span class="label">المنصة:</span><span class="value">Netlify</span></div>
+      <div class="row"><span class="label">نوع الموقع:</span><span class="value">Static (HTML / CSS)</span></div>
+    </section>
+    <footer>تكليف الحوسبة السحابية • 2026</footer>
+  </main>
+</body>
+</html>
